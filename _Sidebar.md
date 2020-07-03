@@ -12,3 +12,4 @@
 
 *Conversions*
 - [Conversions from milliseconds](https://github.com/Luke-zhang-04/date-plus/wiki/msConversions)
+- [Conversions from seconds](https://github.com/Luke-zhang-04/date-plus/wiki/secondsConversions)
