@@ -9,3 +9,6 @@
 
 *Elapse*
 - [getElapsedDays](https://github.com/Luke-zhang-04/date-plus/wiki/getElapsedDays)
+
+*Conversions*
+
