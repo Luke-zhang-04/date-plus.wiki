@@ -32,7 +32,7 @@ public static minutessToSeconds = (mins: number) => number
  * Object that stores hours, minutes, seconds, and milliseconds
  * with the hours, minutes, seconds, and ms keys
  */
-export interface HoursObj {
+interface HoursObj {
     [index: string]: number,
     ms: number,
     seconds: number,
@@ -57,7 +57,7 @@ public static minutesToHours = (mins: number) => HoursObj
  * Object that stores days, hours, minutes, seconds, and milliseconds
  * with the days, hours, minutes, seconds, and ms keys
  */
-export interface DaysObj {
+interface DaysObj {
     [index: string]: number | undefined,
     ms?: number,
     seconds?: number,
