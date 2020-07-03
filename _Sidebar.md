@@ -6,3 +6,6 @@
 - [getDateValues](https://github.com/Luke-zhang-04/date-plus/wiki/getDateValues)
 - [getWordDay](https://github.com/Luke-zhang-04/date-plus/wiki/getWordDay)
 - [getWordMonth](https://github.com/Luke-zhang-04/date-plus/wiki/getWordMonth)
+
+*Elapse*
+- [getElapsedDays](https://github.com/Luke-zhang-04/date-plus/wiki/getElapsedDays)
