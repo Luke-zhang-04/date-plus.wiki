@@ -2,3 +2,4 @@
 - [addZeros](https://github.com/Luke-zhang-04/date-plus/wiki/addZeros)
 - [formatDate](https://github.com/Luke-zhang-04/date-plus/wiki/formatDate)
 - [getDateValues](https://github.com/Luke-zhang-04/date-plus/wiki/getDateValues)
+- [getWordDay](https://github.com/Luke-zhang-04/date-plus/wiki/getWordDay)
