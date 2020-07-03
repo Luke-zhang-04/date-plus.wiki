@@ -6,7 +6,7 @@ type DateFormat = "y:m:d" | "y:d:m" | "m:d:y" | "m:y:d" | "d:m:y" | "d:y:m"
  * Object that stores year, month, and day,
  * with the year, month, and day keys
  */
-export interface YearObj extends MonthObj {
+interface YearObj extends MonthObj {
     [index: string]: number,
     day: number,
     month: number,

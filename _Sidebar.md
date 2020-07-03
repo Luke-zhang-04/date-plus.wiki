@@ -11,4 +11,4 @@
 - [getElapsedDays](https://github.com/Luke-zhang-04/date-plus/wiki/getElapsedDays)
 
 *Conversions*
-
+- [Conversions from milliseconds](https://github.com/Luke-zhang-04/date-plus/wiki/msConversions)
