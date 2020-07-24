@@ -1,7 +1,4 @@
-# Dateplus Wiki
-You will find basic documentation on the usage of the DatePlus object for dateplus@latest, 2.0.0
-
-For use of standard Date methods, see [the MDN guide on the Date object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
+# Date Plus
 
 <p>
     <a href="https://github.com/Luke-zhang-04/date-plus/actions?query=workflow%3A%22Node.js+CI%22"><img src="https://img.shields.io/github/workflow/status/luke-zhang-04/date-plus/Node.js CI?logo=github" alt="build status"/></a>
@@ -9,16 +6,26 @@ For use of standard Date methods, see [the MDN guide on the Date object](https:/
     <a href="https://github.com/Luke-zhang-04/date-plus/blob/master/LICENSE"><img src="https://img.shields.io/github/license/luke-zhang-04/date-plus" alt="license"/></a>
     <a href="https://www.npmjs.com/package/@luke-zhang-04/dateplus"><img src="https://img.shields.io/github/v/release/luke-zhang-04/date-plus?include_prereleases" alt="github version"></a>
     <a href="https://www.npmjs.com/package/@luke-zhang-04/dateplus"><img src="https://img.shields.io/npm/v/@luke-zhang-04/dateplus?logo=npm" alt="npm version"/></a>
+    <a href="https://www.npmjs.com/package/@luke-zhang-04/dateplus"><img src="https://img.shields.io/npm/dt/@luke-zhang-04/dateplus" alt="all time npm downloads"/></a>
 </p>
+
+A simple library to assist with date manipulation (the most horrendous thing a human can be put through), comprising of a series of simple functions for convenience.
 
 ## Installation
 Download from NPM
 ```bash
 # Using NPM
-npm i @luke-zhang-05/dateplus --save
+npm i @luke-zhang-04/dateplus --save
 
 #using Yarn
-yarn add @luke-zhang-05/dateplus
+yarn add @luke-zhang-04/dateplus
+```
+
+Get bundles with curl
+```bash
+curl -L https://github.com/Luke-zhang-04/date-plus/releases/download/v<VERSION_NAME>/dateplus.bundle.min.js -O js/dateplus.bundle.min.js # Download minified file (recommended)
+
+curl -L https://github.com/Luke-zhang-04/date-plus/releases/download/v<VERSION_NAME>/dateplus.bundle.js -O js/dateplus.bundle.js # Download not minfiied file (not recommended for production)
 ```
 
 ## Usage
