@@ -1,5 +1,5 @@
 # Dateplus Wiki
-You will find basic documentation on the usage of the DatePlus object
+You will find basic documentation on the usage of the DatePlus object for dateplus@latest, 2.0.0
 
 For use of standard Date methods, see [the MDN guide on the Date object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
 
@@ -16,11 +16,19 @@ Run in a node environment with a `require` or `import` statement
 ```js
 const DatePlus = require("@luke-zhang-04/dateplus").default
 import DatePlus from "@luke-zhang-04/dateplus"
+
+const myDate = new DatePlus()
 ```
 
 Run in a browser environment by either using webpack or an alternative on the previous solution, or by adding the `dateplus.min.js` to your javascript within the HTML
 ```html
 <script src="js/dateplus.min.js"></script>
+
+<script>
+    // Warning: Object destructuring is an ES6 feature
+    const {DatePlus} = DatePlus, // DatePlus is exposed to one global Namespace
+        myDate = new DatePlus()
+</script>
 ```
 
 No CDN is currently available
