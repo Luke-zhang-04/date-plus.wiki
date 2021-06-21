@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / YearObj
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / YearObj
 
 # Interface: YearObj
 
@@ -6,7 +6,7 @@ Object that stores year, month, and day, with the year, month, and day keys
 
 ## Hierarchy
 
-- [MonthObj](monthobj.md)
+- [MonthObj](monthobj)
 
   ↳ **YearObj**
 
@@ -14,9 +14,9 @@ Object that stores year, month, and day, with the year, month, and day keys
 
 ### Properties
 
-- [day](yearobj.md#day)
-- [month](yearobj.md#month)
-- [year](yearobj.md#year)
+- [day](yearobj#day)
+- [month](yearobj#month)
+- [year](yearobj#year)
 
 ## Properties
 
@@ -26,7 +26,7 @@ Object that stores year, month, and day, with the year, month, and day keys
 
 #### Inherited from
 
-[MonthObj](monthobj.md).[day](monthobj.md#day)
+[MonthObj](monthobj).[day](monthobj#day)
 
 #### Defined in
 
@@ -40,7 +40,7 @@ ___
 
 #### Inherited from
 
-[MonthObj](monthobj.md).[month](monthobj.md#month)
+[MonthObj](monthobj).[month](monthobj#month)
 
 #### Defined in
 

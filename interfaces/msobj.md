@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / MsObj
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / MsObj
 
 # Interface: MsObj
 
@@ -8,7 +8,7 @@ Object that stores milliseconds with the ms key
 
 - **MsObj**
 
-  ↳ [SecondsObj](secondsobj.md)
+  ↳ [SecondsObj](secondsobj)
 
 ## Indexable
 
@@ -18,7 +18,7 @@ Object that stores milliseconds with the ms key
 
 ### Properties
 
-- [ms](msobj.md#ms)
+- [ms](msobj#ms)
 
 ## Properties
 

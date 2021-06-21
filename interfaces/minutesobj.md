@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / MinutesObj
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / MinutesObj
 
 # Interface: MinutesObj
 
@@ -6,19 +6,19 @@ Object that stores minutes, seconds, and milliseconds with the minutes, seconds,
 
 ## Hierarchy
 
-- [SecondsObj](secondsobj.md)
+- [SecondsObj](secondsobj)
 
   ↳ **MinutesObj**
 
-  ↳↳ [HoursObj](hoursobj.md)
+  ↳↳ [HoursObj](hoursobj)
 
 ## Table of contents
 
 ### Properties
 
-- [minutes](minutesobj.md#minutes)
-- [ms](minutesobj.md#ms)
-- [seconds](minutesobj.md#seconds)
+- [minutes](minutesobj#minutes)
+- [ms](minutesobj#ms)
+- [seconds](minutesobj#seconds)
 
 ## Properties
 
@@ -38,7 +38,7 @@ ___
 
 #### Inherited from
 
-[SecondsObj](secondsobj.md).[ms](secondsobj.md#ms)
+[SecondsObj](secondsobj).[ms](secondsobj#ms)
 
 #### Defined in
 
@@ -52,7 +52,7 @@ ___
 
 #### Inherited from
 
-[SecondsObj](secondsobj.md).[seconds](secondsobj.md#seconds)
+[SecondsObj](secondsobj).[seconds](secondsobj#seconds)
 
 #### Defined in
 

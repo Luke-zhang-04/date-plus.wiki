@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / HoursObj
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / HoursObj
 
 # Interface: HoursObj
 
@@ -6,7 +6,7 @@ Object that stores hours, minutes, seconds, and milliseconds with the hours, min
 
 ## Hierarchy
 
-- [MinutesObj](minutesobj.md)
+- [MinutesObj](minutesobj)
 
   ↳ **HoursObj**
 
@@ -14,10 +14,10 @@ Object that stores hours, minutes, seconds, and milliseconds with the hours, min
 
 ### Properties
 
-- [hours](hoursobj.md#hours)
-- [minutes](hoursobj.md#minutes)
-- [ms](hoursobj.md#ms)
-- [seconds](hoursobj.md#seconds)
+- [hours](hoursobj#hours)
+- [minutes](hoursobj#minutes)
+- [ms](hoursobj#ms)
+- [seconds](hoursobj#seconds)
 
 ## Properties
 
@@ -37,7 +37,7 @@ ___
 
 #### Inherited from
 
-[MinutesObj](minutesobj.md).[minutes](minutesobj.md#minutes)
+[MinutesObj](minutesobj).[minutes](minutesobj#minutes)
 
 #### Defined in
 
@@ -51,7 +51,7 @@ ___
 
 #### Inherited from
 
-[MinutesObj](minutesobj.md).[ms](minutesobj.md#ms)
+[MinutesObj](minutesobj).[ms](minutesobj#ms)
 
 #### Defined in
 
@@ -65,7 +65,7 @@ ___
 
 #### Inherited from
 
-[MinutesObj](minutesobj.md).[seconds](minutesobj.md#seconds)
+[MinutesObj](minutesobj).[seconds](minutesobj#seconds)
 
 #### Defined in
 

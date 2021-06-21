@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / Values
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / Values
 
 # Enumeration: Values
 
@@ -16,10 +16,10 @@ DatePlus A simple program to assist with date manipulation
 
 ### Enumeration members
 
-- [HrsPerDay](values.md#hrsperday)
-- [MinsPerHr](values.md#minsperhr)
-- [MsPerSec](values.md#mspersec)
-- [SecsPerMin](values.md#secspermin)
+- [HrsPerDay](values#hrsperday)
+- [MinsPerHr](values#minsperhr)
+- [MsPerSec](values#mspersec)
+- [SecsPerMin](values#secspermin)
 
 ## Enumeration members
 

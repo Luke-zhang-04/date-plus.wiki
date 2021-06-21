@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / SecondsObj
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / SecondsObj
 
 # Interface: SecondsObj
 
@@ -6,18 +6,18 @@ Object that stores seconds and milliseconds with the seconds and ms keys
 
 ## Hierarchy
 
-- [MsObj](msobj.md)
+- [MsObj](msobj)
 
   ↳ **SecondsObj**
 
-  ↳↳ [MinutesObj](minutesobj.md)
+  ↳↳ [MinutesObj](minutesobj)
 
 ## Table of contents
 
 ### Properties
 
-- [ms](secondsobj.md#ms)
-- [seconds](secondsobj.md#seconds)
+- [ms](secondsobj#ms)
+- [seconds](secondsobj#seconds)
 
 ## Properties
 
@@ -27,7 +27,7 @@ Object that stores seconds and milliseconds with the seconds and ms keys
 
 #### Inherited from
 
-[MsObj](msobj.md).[ms](msobj.md#ms)
+[MsObj](msobj).[ms](msobj#ms)
 
 #### Defined in
 

@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / DaysObj
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / DaysObj
 
 # Interface: DaysObj
 
@@ -9,9 +9,9 @@ minutes, seconds, and ms keys
 
 - **DaysObj**
 
-  ↳ [WeeksObj](weeksobj.md)
+  ↳ [WeeksObj](weeksobj)
 
-  ↳ [MonthsObj](monthsobj.md)
+  ↳ [MonthsObj](monthsobj)
 
 ## Indexable
 
@@ -21,11 +21,11 @@ minutes, seconds, and ms keys
 
 ### Properties
 
-- [days](daysobj.md#days)
-- [hours](daysobj.md#hours)
-- [minutes](daysobj.md#minutes)
-- [ms](daysobj.md#ms)
-- [seconds](daysobj.md#seconds)
+- [days](daysobj#days)
+- [hours](daysobj#hours)
+- [minutes](daysobj#minutes)
+- [ms](daysobj#ms)
+- [seconds](daysobj#seconds)
 
 ## Properties
 

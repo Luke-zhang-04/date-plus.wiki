@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / DayObj
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / DayObj
 
 # Interface: DayObj
 
@@ -8,7 +8,7 @@ Object that stores day, with the day key
 
 - **DayObj**
 
-  ↳ [MonthObj](monthobj.md)
+  ↳ [MonthObj](monthobj)
 
 ## Indexable
 
@@ -18,7 +18,7 @@ Object that stores day, with the day key
 
 ### Properties
 
-- [day](dayobj.md#day)
+- [day](dayobj#day)
 
 ## Properties
 

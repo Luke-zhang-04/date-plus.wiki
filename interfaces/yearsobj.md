@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / YearsObj
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / YearsObj
 
 # Interface: YearsObj
 
@@ -7,7 +7,7 @@ the years, months, weeks, days, hours, minutes, seconds, and ms keys
 
 ## Hierarchy
 
-- [MonthsObj](monthsobj.md)
+- [MonthsObj](monthsobj)
 
   ↳ **YearsObj**
 
@@ -15,14 +15,14 @@ the years, months, weeks, days, hours, minutes, seconds, and ms keys
 
 ### Properties
 
-- [days](yearsobj.md#days)
-- [hours](yearsobj.md#hours)
-- [minutes](yearsobj.md#minutes)
-- [months](yearsobj.md#months)
-- [ms](yearsobj.md#ms)
-- [seconds](yearsobj.md#seconds)
-- [weeks](yearsobj.md#weeks)
-- [years](yearsobj.md#years)
+- [days](yearsobj#days)
+- [hours](yearsobj#hours)
+- [minutes](yearsobj#minutes)
+- [months](yearsobj#months)
+- [ms](yearsobj#ms)
+- [seconds](yearsobj#seconds)
+- [weeks](yearsobj#weeks)
+- [years](yearsobj#years)
 
 ## Properties
 
@@ -32,7 +32,7 @@ the years, months, weeks, days, hours, minutes, seconds, and ms keys
 
 #### Inherited from
 
-[MonthsObj](monthsobj.md).[days](monthsobj.md#days)
+[MonthsObj](monthsobj).[days](monthsobj#days)
 
 #### Defined in
 
@@ -46,7 +46,7 @@ ___
 
 #### Inherited from
 
-[MonthsObj](monthsobj.md).[hours](monthsobj.md#hours)
+[MonthsObj](monthsobj).[hours](monthsobj#hours)
 
 #### Defined in
 
@@ -60,7 +60,7 @@ ___
 
 #### Inherited from
 
-[MonthsObj](monthsobj.md).[minutes](monthsobj.md#minutes)
+[MonthsObj](monthsobj).[minutes](monthsobj#minutes)
 
 #### Defined in
 
@@ -74,7 +74,7 @@ ___
 
 #### Inherited from
 
-[MonthsObj](monthsobj.md).[months](monthsobj.md#months)
+[MonthsObj](monthsobj).[months](monthsobj#months)
 
 #### Defined in
 
@@ -88,7 +88,7 @@ ___
 
 #### Inherited from
 
-[MonthsObj](monthsobj.md).[ms](monthsobj.md#ms)
+[MonthsObj](monthsobj).[ms](monthsobj#ms)
 
 #### Defined in
 
@@ -102,7 +102,7 @@ ___
 
 #### Inherited from
 
-[MonthsObj](monthsobj.md).[seconds](monthsobj.md#seconds)
+[MonthsObj](monthsobj).[seconds](monthsobj#seconds)
 
 #### Defined in
 
@@ -116,7 +116,7 @@ ___
 
 #### Inherited from
 
-[MonthsObj](monthsobj.md).[weeks](monthsobj.md#weeks)
+[MonthsObj](monthsobj).[weeks](monthsobj#weeks)
 
 #### Defined in
 

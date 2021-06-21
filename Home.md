@@ -1,4 +1,4 @@
-@luke-zhang-04/dateplus / [Exports](modules.md)
+@luke-zhang-04/dateplus / [Exports](modules)
 
 # Date Plus
 

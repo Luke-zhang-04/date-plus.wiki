@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](../Home.md) / [Exports](../modules.md) / MonthsObj
+[@luke-zhang-04/dateplus](../Home) / [Exports](../modules) / MonthsObj
 
 # Interface: MonthsObj
 
@@ -7,23 +7,23 @@ months, weeks, days, hours, minutes, seconds, and ms keys
 
 ## Hierarchy
 
-- [DaysObj](daysobj.md)
+- [DaysObj](daysobj)
 
   ↳ **MonthsObj**
 
-  ↳↳ [YearsObj](yearsobj.md)
+  ↳↳ [YearsObj](yearsobj)
 
 ## Table of contents
 
 ### Properties
 
-- [days](monthsobj.md#days)
-- [hours](monthsobj.md#hours)
-- [minutes](monthsobj.md#minutes)
-- [months](monthsobj.md#months)
-- [ms](monthsobj.md#ms)
-- [seconds](monthsobj.md#seconds)
-- [weeks](monthsobj.md#weeks)
+- [days](monthsobj#days)
+- [hours](monthsobj#hours)
+- [minutes](monthsobj#minutes)
+- [months](monthsobj#months)
+- [ms](monthsobj#ms)
+- [seconds](monthsobj#seconds)
+- [weeks](monthsobj#weeks)
 
 ## Properties
 
@@ -33,7 +33,7 @@ months, weeks, days, hours, minutes, seconds, and ms keys
 
 #### Inherited from
 
-[DaysObj](daysobj.md).[days](daysobj.md#days)
+[DaysObj](daysobj).[days](daysobj#days)
 
 #### Defined in
 
@@ -47,7 +47,7 @@ ___
 
 #### Inherited from
 
-[DaysObj](daysobj.md).[hours](daysobj.md#hours)
+[DaysObj](daysobj).[hours](daysobj#hours)
 
 #### Defined in
 
@@ -61,7 +61,7 @@ ___
 
 #### Inherited from
 
-[DaysObj](daysobj.md).[minutes](daysobj.md#minutes)
+[DaysObj](daysobj).[minutes](daysobj#minutes)
 
 #### Defined in
 
@@ -85,7 +85,7 @@ ___
 
 #### Inherited from
 
-[DaysObj](daysobj.md).[ms](daysobj.md#ms)
+[DaysObj](daysobj).[ms](daysobj#ms)
 
 #### Defined in
 
@@ -99,7 +99,7 @@ ___
 
 #### Inherited from
 
-[DaysObj](daysobj.md).[seconds](daysobj.md#seconds)
+[DaysObj](daysobj).[seconds](daysobj#seconds)
 
 #### Defined in
 

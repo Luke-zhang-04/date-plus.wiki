@@ -1,4 +1,4 @@
-[@luke-zhang-04/dateplus](Home.md) / Exports
+[@luke-zhang-04/dateplus](Home) / Exports
 
 # @luke-zhang-04/dateplus
 
@@ -6,102 +6,102 @@
 
 ### References
 
-- [default](modules.md#default)
+- [default](modules#default)
 
 ### Enumerations
 
-- [Values](enums/values.md)
+- [Values](enums/values)
 
 ### Classes
 
-- [DatePlus](classes/dateplus.md)
+- [DatePlus](classes/dateplus)
 
 ### Interfaces
 
-- [DayObj](interfaces/dayobj.md)
-- [DaysObj](interfaces/daysobj.md)
-- [HoursObj](interfaces/hoursobj.md)
-- [MinutesObj](interfaces/minutesobj.md)
-- [MonthObj](interfaces/monthobj.md)
-- [MonthsObj](interfaces/monthsobj.md)
-- [MsObj](interfaces/msobj.md)
-- [SecondsObj](interfaces/secondsobj.md)
-- [WeeksObj](interfaces/weeksobj.md)
-- [YearObj](interfaces/yearobj.md)
-- [YearsObj](interfaces/yearsobj.md)
+- [DayObj](interfaces/dayobj)
+- [DaysObj](interfaces/daysobj)
+- [HoursObj](interfaces/hoursobj)
+- [MinutesObj](interfaces/minutesobj)
+- [MonthObj](interfaces/monthobj)
+- [MonthsObj](interfaces/monthsobj)
+- [MsObj](interfaces/msobj)
+- [SecondsObj](interfaces/secondsobj)
+- [WeeksObj](interfaces/weeksobj)
+- [YearObj](interfaces/yearobj)
+- [YearsObj](interfaces/yearsobj)
 
 ### Type aliases
 
-- [DateFormat](modules.md#dateformat)
+- [DateFormat](modules#dateformat)
 
 ### Variables
 
-- [daysReference](modules.md#daysreference)
-- [monthsReference](modules.md#monthsreference)
-- [oneDay](modules.md#oneday)
-- [oneHour](modules.md#onehour)
-- [oneMinute](modules.md#oneminute)
-- [values](modules.md#values)
+- [daysReference](modules#daysreference)
+- [monthsReference](modules#monthsreference)
+- [oneDay](modules#oneday)
+- [oneHour](modules#onehour)
+- [oneMinute](modules#oneminute)
+- [values](modules#values)
 
 ### Functions
 
-- [addZeros](modules.md#addzeros)
-- [daysToHours](modules.md#daystohours)
-- [daysToHrs](modules.md#daystohrs)
-- [daysToMins](modules.md#daystomins)
-- [daysToMinutes](modules.md#daystominutes)
-- [daysToMs](modules.md#daystoms)
-- [daysToSeconds](modules.md#daystoseconds)
-- [daysToSecs](modules.md#daystosecs)
-- [formatDate](modules.md#formatdate)
-- [getDateValues](modules.md#getdatevalues)
-- [getElapsedDays](modules.md#getelapseddays)
-- [getElapsedHours](modules.md#getelapsedhours)
-- [getElapsedMinutes](modules.md#getelapsedminutes)
-- [getElapsedMs](modules.md#getelapsedms)
-- [getElapsedSeconds](modules.md#getelapsedseconds)
-- [getElapsedString](modules.md#getelapsedstring)
-- [getUtcTime](modules.md#getutctime)
-- [getWordDay](modules.md#getwordday)
-- [getWordMonth](modules.md#getwordmonth)
-- [hoursToDays](modules.md#hourstodays)
-- [hoursToMinutes](modules.md#hourstominutes)
-- [hoursToMs](modules.md#hourstoms)
-- [hoursToSeconds](modules.md#hourstoseconds)
-- [hrsToDays](modules.md#hrstodays)
-- [hrsToMins](modules.md#hrstomins)
-- [hrsToMs](modules.md#hrstoms)
-- [hrsToSecs](modules.md#hrstosecs)
-- [minsToDays](modules.md#minstodays)
-- [minsToHrs](modules.md#minstohrs)
-- [minsToMs](modules.md#minstoms)
-- [minsToSecs](modules.md#minstosecs)
-- [minutesToDays](modules.md#minutestodays)
-- [minutesToHours](modules.md#minutestohours)
-- [minutesToMs](modules.md#minutestoms)
-- [minutesToSeconds](modules.md#minutestoseconds)
-- [msToDays](modules.md#mstodays)
-- [msToHours](modules.md#mstohours)
-- [msToHrs](modules.md#mstohrs)
-- [msToMins](modules.md#mstomins)
-- [msToMinutes](modules.md#mstominutes)
-- [msToSeconds](modules.md#mstoseconds)
-- [msToSecs](modules.md#mstosecs)
-- [secondsToDays](modules.md#secondstodays)
-- [secondsToHours](modules.md#secondstohours)
-- [secondsToMinutes](modules.md#secondstominutes)
-- [secondsToMs](modules.md#secondstoms)
-- [secsToDays](modules.md#secstodays)
-- [secsToHrs](modules.md#secstohrs)
-- [secsToMins](modules.md#secstomins)
-- [secsToMs](modules.md#secstoms)
-- [utcToLocal](modules.md#utctolocal)
+- [addZeros](modules#addzeros)
+- [daysToHours](modules#daystohours)
+- [daysToHrs](modules#daystohrs)
+- [daysToMins](modules#daystomins)
+- [daysToMinutes](modules#daystominutes)
+- [daysToMs](modules#daystoms)
+- [daysToSeconds](modules#daystoseconds)
+- [daysToSecs](modules#daystosecs)
+- [formatDate](modules#formatdate)
+- [getDateValues](modules#getdatevalues)
+- [getElapsedDays](modules#getelapseddays)
+- [getElapsedHours](modules#getelapsedhours)
+- [getElapsedMinutes](modules#getelapsedminutes)
+- [getElapsedMs](modules#getelapsedms)
+- [getElapsedSeconds](modules#getelapsedseconds)
+- [getElapsedString](modules#getelapsedstring)
+- [getUtcTime](modules#getutctime)
+- [getWordDay](modules#getwordday)
+- [getWordMonth](modules#getwordmonth)
+- [hoursToDays](modules#hourstodays)
+- [hoursToMinutes](modules#hourstominutes)
+- [hoursToMs](modules#hourstoms)
+- [hoursToSeconds](modules#hourstoseconds)
+- [hrsToDays](modules#hrstodays)
+- [hrsToMins](modules#hrstomins)
+- [hrsToMs](modules#hrstoms)
+- [hrsToSecs](modules#hrstosecs)
+- [minsToDays](modules#minstodays)
+- [minsToHrs](modules#minstohrs)
+- [minsToMs](modules#minstoms)
+- [minsToSecs](modules#minstosecs)
+- [minutesToDays](modules#minutestodays)
+- [minutesToHours](modules#minutestohours)
+- [minutesToMs](modules#minutestoms)
+- [minutesToSeconds](modules#minutestoseconds)
+- [msToDays](modules#mstodays)
+- [msToHours](modules#mstohours)
+- [msToHrs](modules#mstohrs)
+- [msToMins](modules#mstomins)
+- [msToMinutes](modules#mstominutes)
+- [msToSeconds](modules#mstoseconds)
+- [msToSecs](modules#mstosecs)
+- [secondsToDays](modules#secondstodays)
+- [secondsToHours](modules#secondstohours)
+- [secondsToMinutes](modules#secondstominutes)
+- [secondsToMs](modules#secondstoms)
+- [secsToDays](modules#secstodays)
+- [secsToHrs](modules#secstohrs)
+- [secsToMins](modules#secstomins)
+- [secsToMs](modules#secstoms)
+- [utcToLocal](modules#utctolocal)
 
 ## References
 
 ### default
 
-Renames and exports: [DatePlus](classes/dateplus.md)
+Renames and exports: [DatePlus](classes/dateplus)
 
 ## Type aliases
 
@@ -415,7 +415,7 @@ Format date into a string in the form YYYY{seperator}MM{seperator}DD
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
 | `date` | `Date` | `undefined` | Date object to format |
-| `format` | [DateFormat](modules.md#dateformat) | "y:m:d" | Format of string date |
+| `format` | [DateFormat](modules#dateformat) | "y:m:d" | Format of string date |
 | `seperator` | `string` | "/" | String to seperate date values with |
 
 #### Returns
@@ -432,7 +432,7 @@ ___
 
 ### getDateValues
 
-▸ `Const` **getDateValues**(`date`, `format?`, `seperator?`): [YearObj](interfaces/yearobj.md)
+▸ `Const` **getDateValues**(`date`, `format?`, `seperator?`): [YearObj](interfaces/yearobj)
 
 Gets date values and outputs an object
 
@@ -441,12 +441,12 @@ Gets date values and outputs an object
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
 | `date` | `string` | `undefined` | Date to extract values from, months zero indexed |
-| `format` | [DateFormat](modules.md#dateformat) | "y:m:d" | Format of string date |
+| `format` | [DateFormat](modules#dateformat) | "y:m:d" | Format of string date |
 | `seperator` | `string` | "auto" | Seperator the date works with; leave auto for auto detection, limited to 1 char |
 
 #### Returns
 
-[YearObj](interfaces/yearobj.md)
+[YearObj](interfaces/yearobj)
 
 Object with all values
 
@@ -675,7 +675,7 @@ ___
 
 ### hoursToDays
 
-▸ `Const` **hoursToDays**(`hrs`): [DaysObj](interfaces/daysobj.md)
+▸ `Const` **hoursToDays**(`hrs`): [DaysObj](interfaces/daysobj)
 
 #### Parameters
 
@@ -685,7 +685,7 @@ ___
 
 #### Returns
 
-[DaysObj](interfaces/daysobj.md)
+[DaysObj](interfaces/daysobj)
 
 #### Defined in
 
@@ -755,7 +755,7 @@ ___
 
 ### hrsToDays
 
-▸ `Const` **hrsToDays**(`hrs`): [DaysObj](interfaces/daysobj.md)
+▸ `Const` **hrsToDays**(`hrs`): [DaysObj](interfaces/daysobj)
 
 Converts hours to days with remainders
 
@@ -767,7 +767,7 @@ Converts hours to days with remainders
 
 #### Returns
 
-[DaysObj](interfaces/daysobj.md)
+[DaysObj](interfaces/daysobj)
 
 Converted days
 
@@ -851,7 +851,7 @@ ___
 
 ### minsToDays
 
-▸ `Const` **minsToDays**(`mins`): [DaysObj](interfaces/daysobj.md)
+▸ `Const` **minsToDays**(`mins`): [DaysObj](interfaces/daysobj)
 
 Converts minutes to days with remainders
 
@@ -863,7 +863,7 @@ Converts minutes to days with remainders
 
 #### Returns
 
-[DaysObj](interfaces/daysobj.md)
+[DaysObj](interfaces/daysobj)
 
 Converted days
 
@@ -875,7 +875,7 @@ ___
 
 ### minsToHrs
 
-▸ `Const` **minsToHrs**(`mins`): [HoursObj](interfaces/hoursobj.md)
+▸ `Const` **minsToHrs**(`mins`): [HoursObj](interfaces/hoursobj)
 
 Converts minutes to hours with remainders
 
@@ -887,7 +887,7 @@ Converts minutes to hours with remainders
 
 #### Returns
 
-[HoursObj](interfaces/hoursobj.md)
+[HoursObj](interfaces/hoursobj)
 
 Converted hours
 
@@ -947,7 +947,7 @@ ___
 
 ### minutesToDays
 
-▸ `Const` **minutesToDays**(`mins`): [DaysObj](interfaces/daysobj.md)
+▸ `Const` **minutesToDays**(`mins`): [DaysObj](interfaces/daysobj)
 
 #### Parameters
 
@@ -957,7 +957,7 @@ ___
 
 #### Returns
 
-[DaysObj](interfaces/daysobj.md)
+[DaysObj](interfaces/daysobj)
 
 #### Defined in
 
@@ -967,7 +967,7 @@ ___
 
 ### minutesToHours
 
-▸ `Const` **minutesToHours**(`mins`): [HoursObj](interfaces/hoursobj.md)
+▸ `Const` **minutesToHours**(`mins`): [HoursObj](interfaces/hoursobj)
 
 #### Parameters
 
@@ -977,7 +977,7 @@ ___
 
 #### Returns
 
-[HoursObj](interfaces/hoursobj.md)
+[HoursObj](interfaces/hoursobj)
 
 #### Defined in
 
@@ -987,7 +987,7 @@ ___
 
 ### minutesToMs
 
-▸ `Const` **minutesToMs**(`secs`): [DaysObj](interfaces/daysobj.md)
+▸ `Const` **minutesToMs**(`secs`): [DaysObj](interfaces/daysobj)
 
 #### Parameters
 
@@ -997,7 +997,7 @@ ___
 
 #### Returns
 
-[DaysObj](interfaces/daysobj.md)
+[DaysObj](interfaces/daysobj)
 
 #### Defined in
 
@@ -1027,7 +1027,7 @@ ___
 
 ### msToDays
 
-▸ `Const` **msToDays**(`ms`): [DaysObj](interfaces/daysobj.md)
+▸ `Const` **msToDays**(`ms`): [DaysObj](interfaces/daysobj)
 
 Converts milliseconds to days with remainders
 
@@ -1039,7 +1039,7 @@ Converts milliseconds to days with remainders
 
 #### Returns
 
-[DaysObj](interfaces/daysobj.md)
+[DaysObj](interfaces/daysobj)
 
 Object with days, hours, minutes, seconds, and milliseconds
 
@@ -1051,7 +1051,7 @@ ___
 
 ### msToHours
 
-▸ `Const` **msToHours**(`ms`): [HoursObj](interfaces/hoursobj.md)
+▸ `Const` **msToHours**(`ms`): [HoursObj](interfaces/hoursobj)
 
 #### Parameters
 
@@ -1061,7 +1061,7 @@ ___
 
 #### Returns
 
-[HoursObj](interfaces/hoursobj.md)
+[HoursObj](interfaces/hoursobj)
 
 #### Defined in
 
@@ -1071,7 +1071,7 @@ ___
 
 ### msToHrs
 
-▸ `Const` **msToHrs**(`ms`): [HoursObj](interfaces/hoursobj.md)
+▸ `Const` **msToHrs**(`ms`): [HoursObj](interfaces/hoursobj)
 
 Converts milliseconds to hours with remainders
 
@@ -1083,7 +1083,7 @@ Converts milliseconds to hours with remainders
 
 #### Returns
 
-[HoursObj](interfaces/hoursobj.md)
+[HoursObj](interfaces/hoursobj)
 
 Object with hours, minutes, seconds, and milliseconds
 
@@ -1095,7 +1095,7 @@ ___
 
 ### msToMins
 
-▸ `Const` **msToMins**(`ms`): [MinutesObj](interfaces/minutesobj.md)
+▸ `Const` **msToMins**(`ms`): [MinutesObj](interfaces/minutesobj)
 
 Converts milliseconds to minutes with remainders
 
@@ -1107,7 +1107,7 @@ Converts milliseconds to minutes with remainders
 
 #### Returns
 
-[MinutesObj](interfaces/minutesobj.md)
+[MinutesObj](interfaces/minutesobj)
 
 Object with minutes, seconds, and milliseconds
 
@@ -1119,7 +1119,7 @@ ___
 
 ### msToMinutes
 
-▸ `Const` **msToMinutes**(`ms`): [MinutesObj](interfaces/minutesobj.md)
+▸ `Const` **msToMinutes**(`ms`): [MinutesObj](interfaces/minutesobj)
 
 #### Parameters
 
@@ -1129,7 +1129,7 @@ ___
 
 #### Returns
 
-[MinutesObj](interfaces/minutesobj.md)
+[MinutesObj](interfaces/minutesobj)
 
 #### Defined in
 
@@ -1139,7 +1139,7 @@ ___
 
 ### msToSeconds
 
-▸ `Const` **msToSeconds**(`ms`): [SecondsObj](interfaces/secondsobj.md)
+▸ `Const` **msToSeconds**(`ms`): [SecondsObj](interfaces/secondsobj)
 
 #### Parameters
 
@@ -1149,7 +1149,7 @@ ___
 
 #### Returns
 
-[SecondsObj](interfaces/secondsobj.md)
+[SecondsObj](interfaces/secondsobj)
 
 #### Defined in
 
@@ -1159,7 +1159,7 @@ ___
 
 ### msToSecs
 
-▸ `Const` **msToSecs**(`ms`): [SecondsObj](interfaces/secondsobj.md)
+▸ `Const` **msToSecs**(`ms`): [SecondsObj](interfaces/secondsobj)
 
 Converts milliseconds to seconds with remainders
 
@@ -1171,7 +1171,7 @@ Converts milliseconds to seconds with remainders
 
 #### Returns
 
-[SecondsObj](interfaces/secondsobj.md)
+[SecondsObj](interfaces/secondsobj)
 
 Object with seconds and milliseconds
 
@@ -1183,7 +1183,7 @@ ___
 
 ### secondsToDays
 
-▸ `Const` **secondsToDays**(`secs`): [DaysObj](interfaces/daysobj.md)
+▸ `Const` **secondsToDays**(`secs`): [DaysObj](interfaces/daysobj)
 
 #### Parameters
 
@@ -1193,7 +1193,7 @@ ___
 
 #### Returns
 
-[DaysObj](interfaces/daysobj.md)
+[DaysObj](interfaces/daysobj)
 
 #### Defined in
 
@@ -1203,7 +1203,7 @@ ___
 
 ### secondsToHours
 
-▸ `Const` **secondsToHours**(`secs`): [HoursObj](interfaces/hoursobj.md)
+▸ `Const` **secondsToHours**(`secs`): [HoursObj](interfaces/hoursobj)
 
 #### Parameters
 
@@ -1213,7 +1213,7 @@ ___
 
 #### Returns
 
-[HoursObj](interfaces/hoursobj.md)
+[HoursObj](interfaces/hoursobj)
 
 #### Defined in
 
@@ -1223,7 +1223,7 @@ ___
 
 ### secondsToMinutes
 
-▸ `Const` **secondsToMinutes**(`secs`): [MinutesObj](interfaces/minutesobj.md)
+▸ `Const` **secondsToMinutes**(`secs`): [MinutesObj](interfaces/minutesobj)
 
 #### Parameters
 
@@ -1233,7 +1233,7 @@ ___
 
 #### Returns
 
-[MinutesObj](interfaces/minutesobj.md)
+[MinutesObj](interfaces/minutesobj)
 
 #### Defined in
 
@@ -1263,7 +1263,7 @@ ___
 
 ### secsToDays
 
-▸ `Const` **secsToDays**(`secs`): [DaysObj](interfaces/daysobj.md)
+▸ `Const` **secsToDays**(`secs`): [DaysObj](interfaces/daysobj)
 
 Converts seconds to days with remainders
 
@@ -1275,7 +1275,7 @@ Converts seconds to days with remainders
 
 #### Returns
 
-[DaysObj](interfaces/daysobj.md)
+[DaysObj](interfaces/daysobj)
 
 Converted days
 
@@ -1287,7 +1287,7 @@ ___
 
 ### secsToHrs
 
-▸ `Const` **secsToHrs**(`secs`): [HoursObj](interfaces/hoursobj.md)
+▸ `Const` **secsToHrs**(`secs`): [HoursObj](interfaces/hoursobj)
 
 Converts seconds to hours with remainders
 
@@ -1299,7 +1299,7 @@ Converts seconds to hours with remainders
 
 #### Returns
 
-[HoursObj](interfaces/hoursobj.md)
+[HoursObj](interfaces/hoursobj)
 
 Converted hours
 
@@ -1311,7 +1311,7 @@ ___
 
 ### secsToMins
 
-▸ `Const` **secsToMins**(`secs`): [MinutesObj](interfaces/minutesobj.md)
+▸ `Const` **secsToMins**(`secs`): [MinutesObj](interfaces/minutesobj)
 
 Converts seconds to minutes with remainders
 
@@ -1323,7 +1323,7 @@ Converts seconds to minutes with remainders
 
 #### Returns
 
-[MinutesObj](interfaces/minutesobj.md)
+[MinutesObj](interfaces/minutesobj)
 
 Converted minutes
 
